@@ -5,9 +5,9 @@ const Home = () => {
   return (
     <div className="home">
       <div className="home_content">
-        <h1>Mini React Game Engine</h1>
-        <Button variant={BUTTON_VARIANT.PRIMARY} to="/info">
-          Go to Info
+        <h1>Footy Draft Simulator</h1>
+        <Button variant={BUTTON_VARIANT.PRIMARY} to="/team-selection">
+          Start Team Selection
         </Button>
       </div>
     </div>

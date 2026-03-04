@@ -1,11 +1,11 @@
-import goalkeepers from "../../../assets/gameContent/players/goalkeepers";
-import leftBacks from "../../../assets/gameContent/players/leftBacks";
-import centreBacks from "../../../assets/gameContent/players/centreBacks";
-import rightBacks from "../../../assets/gameContent/players/rightBacks";
-import centreMid from "../../../assets/gameContent/players/centreMid";
-import leftWing from "../../../assets/gameContent/players/leftWing";
-import rightWing from "../../../assets/gameContent/players/rightWing";
-import strikers from "../../../assets/gameContent/players/strikers";
+import goalkeepers from "../../../assets/gameContent/players/premierLeague/goalkeepers";
+import leftBacks from "../../../assets/gameContent/players/premierLeague/leftBacks";
+import centreBacks from "../../../assets/gameContent/players/premierLeague/centreBacks";
+import rightBacks from "../../../assets/gameContent/players/premierLeague/rightBacks";
+import centreMid from "../../../assets/gameContent/players/premierLeague/centreMid";
+import leftWing from "../../../assets/gameContent/players/premierLeague/leftWing";
+import rightWing from "../../../assets/gameContent/players/premierLeague/rightWing";
+import strikers from "../../../assets/gameContent/players/premierLeague/strikers";
 
 export const TEAM_SELECTION_DEBUG = true;
 export const PLAYER_POOL_SIZE = 50;
@@ -25,16 +25,85 @@ export const POSITION_POOLS = [
   { key: "strikers", label: "Striker", shortLabel: "ST", players: strikers },
 ];
 
-export const PITCH_SLOTS = [
-  { id: "gk", label: "GK", ratingKey: "gkRating" },
-  { id: "lb", label: "LB", ratingKey: "lbRating" },
-  { id: "cb1", label: "CB 1", ratingKey: "cbRating" },
-  { id: "cb2", label: "CB 2", ratingKey: "cbRating" },
-  { id: "rb", label: "RB", ratingKey: "rbRating" },
-  { id: "cm1", label: "CM 1", ratingKey: "cmRating" },
-  { id: "cm2", label: "CM 2", ratingKey: "cmRating" },
-  { id: "lw", label: "LW", ratingKey: "lwRating" },
-  { id: "rw", label: "RW", ratingKey: "rwRating" },
-  { id: "st1", label: "ST 1", ratingKey: "stRating" },
-  { id: "st2", label: "ST 2", ratingKey: "stRating" },
-];
+export const SLOT_DEFINITIONS = Object.freeze({
+  gk: { id: "gk", label: "GK", ratingKey: "gkRating", isGoalkeeper: true },
+  lb: { id: "lb", label: "LB", ratingKey: "lbRating", isGoalkeeper: false },
+  cb1: { id: "cb1", label: "CB", ratingKey: "cbRating", isGoalkeeper: false },
+  cb2: { id: "cb2", label: "CB", ratingKey: "cbRating", isGoalkeeper: false },
+  rb: { id: "rb", label: "RB", ratingKey: "rbRating", isGoalkeeper: false },
+  cm1: { id: "cm1", label: "CM", ratingKey: "cmRating", isGoalkeeper: false },
+  cm2: { id: "cm2", label: "CM", ratingKey: "cmRating", isGoalkeeper: false },
+  cm3: { id: "cm3", label: "CM", ratingKey: "cmRating", isGoalkeeper: false },
+  lw: { id: "lw", label: "LW", ratingKey: "lwRating", isGoalkeeper: false },
+  rw: { id: "rw", label: "RW", ratingKey: "rwRating", isGoalkeeper: false },
+  st1: { id: "st1", label: "ST", ratingKey: "stRating", isGoalkeeper: false },
+  st2: { id: "st2", label: "ST", ratingKey: "stRating", isGoalkeeper: false },
+});
+
+export const FORMATIONS = Object.freeze([
+  {
+    id: "442",
+    label: "4-4-2",
+    slots: [
+      { id: "gk", x: 50, y: 94 },
+      { id: "rb", x: 78, y: 81 },
+      { id: "cb1", x: 60, y: 81 },
+      { id: "cb2", x: 40, y: 81 },
+      { id: "lb", x: 22, y: 81 },
+      { id: "rw", x: 78, y: 69 },
+      { id: "cm1", x: 60, y: 69 },
+      { id: "cm2", x: 40, y: 69 },
+      { id: "lw", x: 22, y: 69 },
+      { id: "st1", x: 38, y: 58 },
+      { id: "st2", x: 62, y: 58 },
+    ],
+  },
+  {
+    id: "433",
+    label: "4-3-3",
+    slots: [
+      { id: "gk", x: 50, y: 94 },
+      { id: "rb", x: 78, y: 81 },
+      { id: "cb1", x: 60, y: 81 },
+      { id: "cb2", x: 40, y: 81 },
+      { id: "lb", x: 22, y: 81 },
+      { id: "cm1", x: 32, y: 69 },
+      { id: "cm2", x: 50, y: 69 },
+      { id: "cm3", x: 68, y: 69 },
+      { id: "rw", x: 78, y: 60 },
+      { id: "st1", x: 50, y: 58 },
+      { id: "lw", x: 22, y: 60 },
+    ],
+  },
+  {
+    id: "352",
+    label: "3-5-2",
+    slots: [
+      { id: "gk", x: 50, y: 94 },
+      { id: "rb", x: 68, y: 81 },
+      { id: "cb1", x: 50, y: 81 },
+      { id: "lb", x: 32, y: 81 },
+      { id: "rw", x: 80, y: 69 },
+      { id: "cm1", x: 62, y: 69 },
+      { id: "cm2", x: 50, y: 69 },
+      { id: "cm3", x: 38, y: 69 },
+      { id: "lw", x: 20, y: 69 },
+      { id: "st1", x: 38, y: 58 },
+      { id: "st2", x: 62, y: 58 },
+    ],
+  },
+]);
+
+export const DEFAULT_FORMATION_ID = "442";
+
+export const getFormationById = (formationId) =>
+  FORMATIONS.find((formation) => formation.id === formationId) || FORMATIONS[0];
+
+export const getFormationSlots = (formationId) => {
+  const formation = getFormationById(formationId);
+
+  return formation.slots.map((slot) => ({
+    ...slot,
+    ...SLOT_DEFINITIONS[slot.id],
+  }));
+};

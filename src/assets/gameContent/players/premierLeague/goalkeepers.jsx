@@ -2,7 +2,7 @@ const goalkeepers = [
   {
     playerName: "Alisson Becker",
     playerTeam: "Liverpool",
-    gkRating: 93,
+    gkRating: 91,
     lbRating: 6,
     cbRating: 7,
     rbRating: 6,
@@ -14,7 +14,7 @@ const goalkeepers = [
   {
     playerName: "Pepe Reina",
     playerTeam: "Liverpool",
-    gkRating: 87,
+    gkRating: 83,
     lbRating: 4,
     cbRating: 5,
     rbRating: 4,
@@ -26,7 +26,7 @@ const goalkeepers = [
   {
     playerName: "Jerzy Dudek",
     playerTeam: "Liverpool",
-    gkRating: 81,
+    gkRating: 75,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -38,7 +38,7 @@ const goalkeepers = [
   {
     playerName: "Bruce Grobbelaar",
     playerTeam: "Liverpool",
-    gkRating: 84,
+    gkRating: 79,
     lbRating: 2,
     cbRating: 3,
     rbRating: 2,
@@ -50,7 +50,7 @@ const goalkeepers = [
   {
     playerName: "Simon Mignolet",
     playerTeam: "Liverpool",
-    gkRating: 73,
+    gkRating: 64,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -62,7 +62,7 @@ const goalkeepers = [
   {
     playerName: "David Seaman",
     playerTeam: "Arsenal",
-    gkRating: 92,
+    gkRating: 90,
     lbRating: 3,
     cbRating: 5,
     rbRating: 3,
@@ -74,7 +74,7 @@ const goalkeepers = [
   {
     playerName: "Jens Lehmann",
     playerTeam: "Arsenal",
-    gkRating: 88,
+    gkRating: 84,
     lbRating: 4,
     cbRating: 5,
     rbRating: 4,
@@ -86,7 +86,7 @@ const goalkeepers = [
   {
     playerName: "Bernd Leno",
     playerTeam: "Arsenal",
-    gkRating: 79,
+    gkRating: 72,
     lbRating: 4,
     cbRating: 5,
     rbRating: 4,
@@ -98,7 +98,7 @@ const goalkeepers = [
   {
     playerName: "Aaron Ramsdale",
     playerTeam: "Arsenal",
-    gkRating: 78,
+    gkRating: 71,
     lbRating: 5,
     cbRating: 6,
     rbRating: 5,
@@ -110,7 +110,7 @@ const goalkeepers = [
   {
     playerName: "David Raya",
     playerTeam: "Arsenal",
-    gkRating: 77,
+    gkRating: 69,
     lbRating: 6,
     cbRating: 6,
     rbRating: 6,
@@ -134,7 +134,7 @@ const goalkeepers = [
   {
     playerName: "David de Gea",
     playerTeam: "Manchester United",
-    gkRating: 94,
+    gkRating: 92,
     lbRating: 3,
     cbRating: 5,
     rbRating: 3,
@@ -146,7 +146,7 @@ const goalkeepers = [
   {
     playerName: "Edwin van der Sar",
     playerTeam: "Manchester United",
-    gkRating: 96,
+    gkRating: 95,
     lbRating: 5,
     cbRating: 6,
     rbRating: 5,
@@ -158,7 +158,7 @@ const goalkeepers = [
   {
     playerName: "Fabien Barthez",
     playerTeam: "Manchester United",
-    gkRating: 83,
+    gkRating: 77,
     lbRating: 4,
     cbRating: 5,
     rbRating: 4,
@@ -170,7 +170,7 @@ const goalkeepers = [
   {
     playerName: "Dean Henderson",
     playerTeam: "Manchester United",
-    gkRating: 72,
+    gkRating: 63,
     lbRating: 4,
     cbRating: 5,
     rbRating: 4,
@@ -182,7 +182,7 @@ const goalkeepers = [
   {
     playerName: "Ederson",
     playerTeam: "Manchester City",
-    gkRating: 92,
+    gkRating: 90,
     lbRating: 7,
     cbRating: 7,
     rbRating: 7,
@@ -194,7 +194,7 @@ const goalkeepers = [
   {
     playerName: "Joe Hart",
     playerTeam: "Manchester City",
-    gkRating: 89,
+    gkRating: 86,
     lbRating: 3,
     cbRating: 5,
     rbRating: 3,
@@ -206,7 +206,7 @@ const goalkeepers = [
   {
     playerName: "Claudio Bravo",
     playerTeam: "Manchester City",
-    gkRating: 75,
+    gkRating: 67,
     lbRating: 5,
     cbRating: 5,
     rbRating: 5,
@@ -218,7 +218,7 @@ const goalkeepers = [
   {
     playerName: "Zack Steffen",
     playerTeam: "Manchester City",
-    gkRating: 70,
+    gkRating: 60,
     lbRating: 4,
     cbRating: 4,
     rbRating: 4,
@@ -230,7 +230,7 @@ const goalkeepers = [
   {
     playerName: "Stefan Ortega",
     playerTeam: "Manchester City",
-    gkRating: 74,
+    gkRating: 65,
     lbRating: 5,
     cbRating: 5,
     rbRating: 5,
@@ -254,7 +254,7 @@ const goalkeepers = [
   {
     playerName: "Thibaut Courtois",
     playerTeam: "Chelsea",
-    gkRating: 93,
+    gkRating: 91,
     lbRating: 3,
     cbRating: 5,
     rbRating: 3,
@@ -266,7 +266,7 @@ const goalkeepers = [
   {
     playerName: "Edouard Mendy",
     playerTeam: "Chelsea",
-    gkRating: 85,
+    gkRating: 80,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -278,7 +278,7 @@ const goalkeepers = [
   {
     playerName: "Kepa Arrizabalaga",
     playerTeam: "Chelsea",
-    gkRating: 72,
+    gkRating: 63,
     lbRating: 4,
     cbRating: 4,
     rbRating: 4,
@@ -290,7 +290,7 @@ const goalkeepers = [
   {
     playerName: "Carlo Cudicini",
     playerTeam: "Chelsea",
-    gkRating: 84,
+    gkRating: 79,
     lbRating: 2,
     cbRating: 4,
     rbRating: 2,
@@ -302,7 +302,7 @@ const goalkeepers = [
   {
     playerName: "Hugo Lloris",
     playerTeam: "Tottenham Hotspur",
-    gkRating: 90,
+    gkRating: 87,
     lbRating: 4,
     cbRating: 5,
     rbRating: 4,
@@ -314,7 +314,7 @@ const goalkeepers = [
   {
     playerName: "Heurelho Gomes",
     playerTeam: "Tottenham Hotspur",
-    gkRating: 76,
+    gkRating: 68,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -326,7 +326,7 @@ const goalkeepers = [
   {
     playerName: "Paul Robinson",
     playerTeam: "Tottenham Hotspur",
-    gkRating: 80,
+    gkRating: 73,
     lbRating: 4,
     cbRating: 4,
     rbRating: 4,
@@ -338,7 +338,7 @@ const goalkeepers = [
   {
     playerName: "Michel Vorm",
     playerTeam: "Tottenham Hotspur",
-    gkRating: 73,
+    gkRating: 64,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -350,7 +350,7 @@ const goalkeepers = [
   {
     playerName: "Brad Friedel",
     playerTeam: "Tottenham Hotspur",
-    gkRating: 86,
+    gkRating: 82,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -362,7 +362,7 @@ const goalkeepers = [
   {
     playerName: "Mark Bosnich",
     playerTeam: "Aston Villa",
-    gkRating: 82,
+    gkRating: 76,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -374,7 +374,7 @@ const goalkeepers = [
   {
     playerName: "Emiliano Martinez",
     playerTeam: "Aston Villa",
-    gkRating: 89,
+    gkRating: 86,
     lbRating: 5,
     cbRating: 6,
     rbRating: 5,
@@ -386,7 +386,7 @@ const goalkeepers = [
   {
     playerName: "Thomas Sorensen",
     playerTeam: "Aston Villa",
-    gkRating: 80,
+    gkRating: 73,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -398,7 +398,7 @@ const goalkeepers = [
   {
     playerName: "Jed Steer",
     playerTeam: "Aston Villa",
-    gkRating: 70,
+    gkRating: 60,
     lbRating: 2,
     cbRating: 3,
     rbRating: 2,
@@ -410,7 +410,7 @@ const goalkeepers = [
   {
     playerName: "Brad Guzan",
     playerTeam: "Aston Villa",
-    gkRating: 77,
+    gkRating: 69,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -422,7 +422,7 @@ const goalkeepers = [
   {
     playerName: "Shay Given",
     playerTeam: "Newcastle United",
-    gkRating: 91,
+    gkRating: 88,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -434,7 +434,7 @@ const goalkeepers = [
   {
     playerName: "Tim Krul",
     playerTeam: "Newcastle United",
-    gkRating: 81,
+    gkRating: 75,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -446,7 +446,7 @@ const goalkeepers = [
   {
     playerName: "Martin Dubravka",
     playerTeam: "Newcastle United",
-    gkRating: 79,
+    gkRating: 72,
     lbRating: 4,
     cbRating: 4,
     rbRating: 4,
@@ -458,7 +458,7 @@ const goalkeepers = [
   {
     playerName: "Pavel Srnicek",
     playerTeam: "Newcastle United",
-    gkRating: 78,
+    gkRating: 71,
     lbRating: 2,
     cbRating: 4,
     rbRating: 2,
@@ -470,7 +470,7 @@ const goalkeepers = [
   {
     playerName: "Nick Pope",
     playerTeam: "Newcastle United",
-    gkRating: 88,
+    gkRating: 84,
     lbRating: 4,
     cbRating: 5,
     rbRating: 4,
@@ -482,7 +482,7 @@ const goalkeepers = [
   {
     playerName: "Neville Southall",
     playerTeam: "Everton",
-    gkRating: 97,
+    gkRating: 96,
     lbRating: 1,
     cbRating: 2,
     rbRating: 1,
@@ -494,7 +494,7 @@ const goalkeepers = [
   {
     playerName: "Jordan Pickford",
     playerTeam: "Everton",
-    gkRating: 87,
+    gkRating: 83,
     lbRating: 5,
     cbRating: 6,
     rbRating: 5,
@@ -506,7 +506,7 @@ const goalkeepers = [
   {
     playerName: "Nigel Martyn",
     playerTeam: "Everton",
-    gkRating: 89,
+    gkRating: 86,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
@@ -518,7 +518,7 @@ const goalkeepers = [
   {
     playerName: "Richard Wright",
     playerTeam: "Everton",
-    gkRating: 72,
+    gkRating: 63,
     lbRating: 2,
     cbRating: 3,
     rbRating: 2,
@@ -530,7 +530,7 @@ const goalkeepers = [
   {
     playerName: "Maarten Stekelenburg",
     playerTeam: "Everton",
-    gkRating: 71,
+    gkRating: 61,
     lbRating: 3,
     cbRating: 4,
     rbRating: 3,
